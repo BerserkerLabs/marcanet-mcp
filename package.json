@@ -1,6 +1,6 @@
 {
   "name": "@berserkerlabshq/marcanet-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "mcpName": "io.github.BerserkerLabs/marcanet-mcp",
   "description": "MCP server for trademark searches in IMPI Marcanet 2.0 (Mexico)",
   "keywords": [
