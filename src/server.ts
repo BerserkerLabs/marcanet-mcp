@@ -109,7 +109,7 @@ const trademark = z.object({
   applicationType: nullableText,
   markType: nullableText,
   classes: z.array(z.number()).describe('Above 45 are pre-Nice national classes'),
-  filedOn: day,
+  filedOn: day.describe('Filing date when caseFile is loaded; otherwise the date IMPI received the application, which can be days later'),
   registeredOn: day,
   expiresOn: day,
   owners: z.array(z.string()),

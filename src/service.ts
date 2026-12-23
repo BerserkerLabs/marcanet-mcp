@@ -347,7 +347,8 @@ export class TrademarkService {
   private async withCaseFile(mark: Trademark, load: boolean, warnings: string[]): Promise<MarkRecord> {
     if (!load) return { ...mark, caseFile: null };
     try {
-      return { ...mark, caseFile: toCaseFile(await this.api.getCaseFile(mark)) };
+      const file = await this.api.getCaseFile(mark);
+      return { ...mark, filedOn: file.FechaPresentacion ?? mark.filedOn, caseFile: toCaseFile(file) };
     } catch (error) {
       warnings.push(`Case file ${mark.expediente} could not be loaded: ${messageOf(error)}`);
       return { ...mark, caseFile: null };

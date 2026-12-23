@@ -162,6 +162,17 @@ describe('check_trademark_availability', () => {
 });
 
 describe('get_trademark_status', () => {
+  it('takes the filing date from the case file, since search results only carry the reception date', async () => {
+    const filedOn = async (FechaPresentacion: string | null) => {
+      const mark = row(609618, 'HOTEL LUNA AZUL', { ...active, FechaRecepcion: '2003-07-11' });
+      const api = fakeApi({ searchSimple: async () => pageOf([mark]), getCaseFile: async () => caseFile({ FechaPresentacion }) });
+      const { data } = await call(api, 'get_trademark_status', { expediente: 609618 });
+      return data.matches[0].filedOn;
+    };
+    expect(await filedOn('2003-07-08')).toBe('2003-07-08');
+    expect(await filedOn(null)).toBe('2003-07-11');
+  });
+
   const both = pageOf([row(1, 'A', active), row(2, 'B', { ...active, IdTipoSolicitud: 3 }), row(3, 'C', { ...active, Registro: 99 })]);
 
   it('returns every match for a number, and filters by type', async () => {
