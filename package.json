@@ -1,5 +1,5 @@
 {
-  "name": "marcanet-mcp",
+  "name": "@berserkerlabshq/marcanet-mcp",
   "version": "0.1.0",
   "description": "MCP server for trademark searches in IMPI Marcanet 2.0 (Mexico)",
   "keywords": [
@@ -19,12 +19,16 @@
   },
   "bugs": "https://github.com/BerserkerLabs/marcanet-mcp/issues",
   "type": "module",
-  "private": true,
+  "publishConfig": {
+    "access": "public"
+  },
   "bin": {
     "marcanet-mcp": "dist/index.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "NOTICE",
+    "DISCLAIMER.md"
   ],
   "engines": {
     "node": ">=20"
@@ -33,7 +37,8 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "smoke": "node scripts/smoke.mjs"
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.6.0",
