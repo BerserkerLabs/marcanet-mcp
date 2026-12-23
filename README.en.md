@@ -21,33 +21,24 @@ An [MCP](https://modelcontextprotocol.io) server for [Marcanet 2.0](https://marc
 
 ## 🚀 Install
 
-You need [Node.js 20+](https://nodejs.org) and Git.
-
-```bash
-git clone https://github.com/BerserkerLabs/marcanet-mcp.git
-cd marcanet-mcp
-npm install
-npm run build
-```
-
-Then connect your client **from that same folder**:
+You need [Node.js 20+](https://nodejs.org). Run the command for your client:
 
 **Claude Code**
 
 ```bash
-claude mcp add --scope user marcanet -- node "$(pwd)/dist/index.js"
+claude mcp add --scope user marcanet -- npx -y @berserkerlabshq/marcanet-mcp
 ```
 
 **Codex**
 
 ```bash
-codex mcp add marcanet -- node "$(pwd)/dist/index.js"
+codex mcp add marcanet -- npx -y @berserkerlabshq/marcanet-mcp
 ```
 
 **Gemini CLI**
 
 ```bash
-gemini mcp add --scope user marcanet node "$(pwd)/dist/index.js"
+gemini mcp add --scope user marcanet npx -- -y @berserkerlabshq/marcanet-mcp
 ```
 
 <details>
@@ -55,14 +46,14 @@ gemini mcp add --scope user marcanet node "$(pwd)/dist/index.js"
 
 <br>
 
-Many clients that run local (stdio) MCP servers accept this format. Use the absolute path of your copy:
+Many clients that run local (stdio) MCP servers accept this format:
 
 ```json
 {
   "mcpServers": {
     "marcanet": {
-      "command": "node",
-      "args": ["/absolute/path/to/marcanet-mcp/dist/index.js"]
+      "command": "npx",
+      "args": ["-y", "@berserkerlabshq/marcanet-mcp"]
     }
   }
 }
@@ -197,6 +188,18 @@ IMPI's own label is misleading: many registered, unexpired marks appear as "En t
 - The API is unofficial and may change. A failure is reported as an error, never as "no results".
 
 ## 🛠 Development
+
+To change the code or run it without npm, clone the repository:
+
+```bash
+git clone https://github.com/BerserkerLabs/marcanet-mcp.git
+cd marcanet-mcp
+npm install
+npm run build
+claude mcp add --scope user marcanet -- node "$(pwd)/dist/index.js"
+```
+
+Checks:
 
 ```bash
 npm run typecheck
