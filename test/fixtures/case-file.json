@@ -1,0 +1,214 @@
+{
+  "Result": {
+    "Code": 200,
+    "TraceId": null,
+    "Error": null,
+    "Status": true
+  },
+  "Data": {
+    "TipoSolicitud": 1,
+    "TipoSolicitudDescripcion": "REGISTRO DE MARCA",
+    "AnoSolicitud": 1900,
+    "ExpedienteNumero": 22700,
+    "TextoClases": "2 5 29 30 31 32",
+    "Origen": "F",
+    "OrigenDescripcion": "FÍSICO",
+    "TipoMarca": -1,
+    "TipoMarcaDescripcion": null,
+    "TipoComposicion": 3,
+    "TipoComposicionDescripcion": "MIXTA",
+    "FechaPresentacion": "1943-09-22T00:00:00",
+    "FechaRecepcion": null,
+    "FechaRecepcionKf": "1943-09-22T00:00:00",
+    "FechaPrimerUso": null,
+    "FechaOposicion": null,
+    "FechaVigencia": "2033-09-22T00:00:00",
+    "NumRegistro": 46460,
+    "FechaRegistro": "1944-01-15T00:00:00",
+    "NumRegistroInternacional": "-1",
+    "RegistrationDate": null,
+    "DescripcionMarca": null,
+    "ClaseNacional": "46",
+    "LeyendasFiguras": null,
+    "Traduccion": null,
+    "Transliteracion": null,
+    "IndMarcaColectiva": 0,
+    "IndDesignacionPosterior": -1,
+    "CodigoOficinaReceptora": 0,
+    "OficinaReceptoraDescripcion": "IMPI OFICINA CENTRAL",
+    "CodigoDelegacionFederal": 0,
+    "DelegacionFederalDescripcion": "IMPI OFICINA CENTRAL",
+    "TipoSeleccionClase": null,
+    "Token": null,
+    "IndBaja": 0,
+    "IndDepuracion": 0,
+    "IndPublico": 1,
+    "ExisteDoc": false,
+    "FileMarca": 0,
+    "Extension_Archivo": null,
+    "IndDesplegable": null,
+    "SubTipoSolicitud": null,
+    "SubtipoSolicitudDescripcion": null,
+    "UsuarioOrigen": null,
+    "Estatus": null,
+    "ShowCodigoViena": true,
+    "Denominacion": {
+      "Texto": "BIMBO"
+    },
+    "Interesados": [
+      {
+        "Codigo": 208136,
+        "CodigoRelacion": 3,
+        "Nombre": "GRUPO BIMBO, S.A. DE C.V.",
+        "TipoPersona": null,
+        "Nacionalidad": "MX",
+        "CodigoNacionalidad": "MX",
+        "RFC": "XAXX010101000",
+        "Telefono": "555-0100",
+        "Fax": "555-0100",
+        "Email": "contact@example.com",
+        "Direccion": {
+          "Calle": "EXAMPLE STREET 1",
+          "Poblacion": "EXAMPLE CITY",
+          "CodigoPostal": "00000",
+          "Pais": "MX",
+          "CodigoPais": "MX"
+        }
+      },
+      {
+        "Codigo": 321404,
+        "CodigoRelacion": 1,
+        "Nombre": "GRUPO BIMBO, S.A.B. DE C.V.",
+        "TipoPersona": null,
+        "Nacionalidad": "MX",
+        "CodigoNacionalidad": "MX",
+        "RFC": "XAXX010101000",
+        "Telefono": "555-0100",
+        "Fax": "555-0100",
+        "Email": "contact@example.com",
+        "Direccion": {
+          "Calle": "EXAMPLE STREET 1",
+          "Poblacion": "EXAMPLE CITY",
+          "CodigoPostal": "00000",
+          "Pais": "MX",
+          "CodigoPais": "MX"
+        }
+      }
+    ],
+    "Titulares": [
+      {
+        "Codigo": 321404,
+        "CodigoRelacion": null,
+        "Nombre": "GRUPO BIMBO, S.A.B. DE C.V.",
+        "TipoPersona": null,
+        "Nacionalidad": "MX",
+        "CodigoNacionalidad": "MX",
+        "RFC": "XAXX010101000",
+        "Telefono": "555-0100",
+        "Fax": "555-0100",
+        "Email": "contact@example.com",
+        "Direccion": {
+          "Calle": "EXAMPLE STREET 1",
+          "Poblacion": "EXAMPLE CITY",
+          "CodigoPostal": "00000",
+          "Pais": "MX",
+          "CodigoPais": "MX"
+        }
+      }
+    ],
+    "Licenciatarios": [],
+    "TitularesAnteriores": [
+      {
+        "Codigo": 208136,
+        "CodigoRelacion": null,
+        "Nombre": "GRUPO BIMBO, S.A. DE C.V.",
+        "TipoPersona": null,
+        "Nacionalidad": "MX",
+        "CodigoNacionalidad": "MX",
+        "RFC": "XAXX010101000",
+        "Telefono": "555-0100",
+        "Fax": "555-0100",
+        "Email": "contact@example.com",
+        "Direccion": {
+          "Calle": "EXAMPLE STREET 1",
+          "Poblacion": "EXAMPLE CITY",
+          "CodigoPostal": "00000",
+          "Pais": "MX",
+          "CodigoPais": "MX"
+        }
+      }
+    ],
+    "UsuariosAutorizados": [],
+    "Apoderados": [
+      {
+        "Codigo": 67338,
+        "CodigoRelacion": null,
+        "Nombre": "EXAMPLE REPRESENTATIVE",
+        "TipoPersona": null,
+        "Nacionalidad": null,
+        "CodigoNacionalidad": null,
+        "RFC": "XAXX010101000",
+        "Telefono": "555-0100",
+        "Fax": "555-0100",
+        "Email": "contact@example.com",
+        "Direccion": {
+          "Calle": "EXAMPLE STREET 1",
+          "Poblacion": "EXAMPLE CITY",
+          "CodigoPostal": "00000",
+          "Pais": "MX",
+          "CodigoPais": "MX"
+        }
+      }
+    ],
+    "Establecimiento": null,
+    "Avisos": [],
+    "CodigoViena": [
+      {
+        "Codigo": "27.5.9",
+        "Categoria": 27,
+        "Division": 5,
+        "Seccion": 9,
+        "Descripcion": "(A) SECUENCIAS DE LETRAS PRESENTANDO FORMAS DE ESCRITURA DISTINTAS"
+      },
+      {
+        "Codigo": "27.5.11",
+        "Categoria": 27,
+        "Division": 5,
+        "Seccion": 11,
+        "Descripcion": "(A) LETRAS SUBRAYADAS, SOBRE LINEADAS, ENCUADRADAS O TACHADAS POR UNO O VARIOS TRAZOS"
+      }
+    ],
+    "Prioridades": [],
+    "ProductosServicios": [
+      {
+        "Clase": 32,
+        "TipoClase": "I",
+        "Producto": "SOLO JUGOS DE FRUTAS Y POLVOS PARA PREPARAR BEBIDAS ALIMENTICIAS."
+      },
+      {
+        "Clase": 46,
+        "TipoClase": "N",
+        "Producto": "ALIMENTOS Y SUS INGREDIENTES."
+      }
+    ],
+    "Convenios": [],
+    "Tramites": [
+      {
+        "TipoTramite": 1,
+        "Status": 1,
+        "Folio": null,
+        "Serie": null,
+        "Descripcion": null,
+        "FechaInicio": null,
+        "FechaConclusion": null,
+        "CountDictamenes": 0,
+        "CountPromociones": 0,
+        "ContentId": null,
+        "Email": "contact@example.com",
+        "IndDesplegable": null,
+        "Dictamenes": [],
+        "Promociones": []
+      }
+    ]
+  }
+}

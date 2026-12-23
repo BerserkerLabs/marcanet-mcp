@@ -1,0 +1,117 @@
+{
+  "Result": {
+    "Code": 200,
+    "TraceId": null,
+    "Error": null,
+    "Status": true
+  },
+  "Data": [
+    {
+      "DetailsAvailable": true,
+      "No": "1",
+      "NameSimilarity": null,
+      "SimilarName": null,
+      "OracleTextScore": 0,
+      "BySynonym": false,
+      "DatosGenerales": {
+        "Origen": "FÍSICO",
+        "TipoSolicitud": "REGISTRO DE MARCA",
+        "TipoMarca": "MIXTA",
+        "IdTipoSolicitud": 1,
+        "AnoSolicitud": 1985,
+        "Expediente": 1329490,
+        "Registro": 1361508,
+        "TxtClases": "30",
+        "Denominacion": "BIMBO",
+        "Estatus": "Concedido",
+        "FechaRecepcion": "2012-11-29T00:00:00",
+        "FechaRegistro": "2013-04-18T00:00:00",
+        "FechaVigencia": "2022-11-28T00:00:00",
+        "FechaPrimerUso": null,
+        "FechaPublicacionGaceta": null
+      },
+      "Interesado": [
+        {
+          "NombreInteresado": "BIMBO, S.A. DE C.V.",
+          "RelacionDescripcion": "LICENCIATARIO"
+        },
+        {
+          "NombreInteresado": "GRUPO BIMBO, S.A.B. DE C.V.",
+          "RelacionDescripcion": "TITULAR"
+        }
+      ],
+      "SignoDistintivo": null,
+      "Coincidencia": null
+    },
+    {
+      "DetailsAvailable": true,
+      "No": "2",
+      "NameSimilarity": null,
+      "SimilarName": null,
+      "OracleTextScore": 0,
+      "BySynonym": false,
+      "DatosGenerales": {
+        "Origen": "FÍSICO",
+        "TipoSolicitud": "REGISTRO DE MARCA",
+        "TipoMarca": "MIXTA",
+        "IdTipoSolicitud": 1,
+        "AnoSolicitud": 1985,
+        "Expediente": 1483196,
+        "Registro": 1517087,
+        "TxtClases": "30",
+        "Denominacion": "BIMBO",
+        "Estatus": "Concedido",
+        "FechaRecepcion": "2014-05-08T00:00:00",
+        "FechaRegistro": "2015-02-25T00:00:00",
+        "FechaVigencia": "2024-05-07T00:00:00",
+        "FechaPrimerUso": null,
+        "FechaPublicacionGaceta": null
+      },
+      "Interesado": [
+        {
+          "NombreInteresado": "BIMBO, S.A. DE C.V.",
+          "RelacionDescripcion": "LICENCIATARIO"
+        },
+        {
+          "NombreInteresado": "GRUPO BIMBO, S.A.B. DE C.V.",
+          "RelacionDescripcion": "TITULAR"
+        }
+      ],
+      "SignoDistintivo": null,
+      "Coincidencia": null
+    },
+    {
+      "DetailsAvailable": true,
+      "No": "3",
+      "NameSimilarity": null,
+      "SimilarName": null,
+      "OracleTextScore": 0,
+      "BySynonym": false,
+      "DatosGenerales": {
+        "Origen": "MARCA EN LÍNEA",
+        "TipoSolicitud": "REGISTRO DE MARCA",
+        "TipoMarca": "MIXTA",
+        "IdTipoSolicitud": 1,
+        "AnoSolicitud": 1985,
+        "Expediente": 2138905,
+        "Registro": 2019544,
+        "TxtClases": "30",
+        "Denominacion": "BIMBO",
+        "Estatus": "Concedido",
+        "FechaRecepcion": "2018-12-04T00:00:00",
+        "FechaRegistro": "2019-07-10T00:00:00",
+        "FechaVigencia": "2028-12-04T00:00:00",
+        "FechaPrimerUso": null,
+        "FechaPublicacionGaceta": "2018-12-17T00:00:00"
+      },
+      "Interesado": [
+        {
+          "NombreInteresado": "GRUPO BIMBO S.A.B. DE C.V.",
+          "RelacionDescripcion": "TITULAR"
+        }
+      ],
+      "SignoDistintivo": null,
+      "Coincidencia": null
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "Result": {
+    "Code": 200,
+    "TraceId": null,
+    "Error": null,
+    "Status": true
+  },
+  "Data": {
+    "TotalRecords": 97,
+    "HasPreviousPage": false,
+    "HasNextPage": true,
+    "TotalPages": 49,
+    "Results": [
+      {
+        "No": "1",
+        "AnoSolicitud": 1985,
+        "Expediente": 3754008,
+        "TipoSolicitudId": 1,
+        "Origen": "MARCA EN LÍNEA",
+        "TipoSolicitud": "REGISTRO DE MARCA",
+        "TipoMarca": "",
+        "TipoComposicion": "NOMINATIVA",
+        "TxtClases": "9",
+        "Registro": null,
+        "Estatus": null,
+        "Denominacion": "NEXO",
+        "Titulares": "NEXO INC.",
+        "FechaRecepcion": "2026-11-26T00:00:00",
+        "FechaRegistro": null,
+        "FechaVigencia": null,
+        "FechaPrimerUso": null,
+        "FechaPublicacionGaceta": "2026-12-03T00:00:00",
+        "OracleTextScore": 0,
+        "PhoneticScore": 100,
+        "FigurativeScore": 0,
+        "ScoreFinal": 100,
+        "NameSimilarity": null,
+        "SimilarName": null,
+        "BySynonym": false
+      },
+      {
+        "No": "2",
+        "AnoSolicitud": 1985,
+        "Expediente": 3597855,
+        "TipoSolicitudId": 1,
+        "Origen": "MARCA EN LÍNEA",
+        "TipoSolicitud": "REGISTRO DE MARCA",
+        "TipoMarca": "",
+        "TipoComposicion": "MIXTA",
+        "TxtClases": "9",
+        "Registro": null,
+        "Estatus": null,
+        "Denominacion": "NEXO",
+        "Titulares": "NEXO INC.",
+        "FechaRecepcion": "2026-04-09T00:00:00",
+        "FechaRegistro": null,
+        "FechaVigencia": null,
+        "FechaPrimerUso": null,
+        "FechaPublicacionGaceta": "2026-04-16T00:00:00",
+        "OracleTextScore": 0,
+        "PhoneticScore": 100,
+        "FigurativeScore": 0,
+        "ScoreFinal": 100,
+        "NameSimilarity": null,
+        "SimilarName": null,
+        "BySynonym": false
+      }
+    ],
+    "Synonyms": null,
+    "HasSynonymResults": false
+  }
+}
