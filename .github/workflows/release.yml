@@ -1,5 +1,6 @@
 # Opens a release PR from the Conventional Commits on main. Merging that PR
-# creates the tag and GitHub release, and publishes the package to npm.
+# creates the tag and GitHub release, publishes the package to npm, and updates
+# the MCP Registry entry.
 # See docs/internal/releasing.md.
 name: Release
 
@@ -48,3 +49,36 @@ jobs:
           package-manager-cache: false
       - run: npm ci
       - run: npm publish # prepublishOnly runs the type check, tests and build
+
+  # A separate job, so it can be run again without publishing to npm twice.
+  mcp-registry:
+    needs: [release-please, publish]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write # signs in to the MCP Registry: no token is stored
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.41
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.release-please.outputs.tag_name }}
+          persist-credentials: false
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download and verify mcp-publisher
+        run: |
+          archive=mcp-publisher_linux_amd64.tar.gz
+          repo=https://github.com/modelcontextprotocol/registry
+          curl -fsSL --remote-name-all \
+            "$repo/releases/download/$MCP_PUBLISHER_VERSION/$archive" \
+            "$repo/releases/download/$MCP_PUBLISHER_VERSION/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "$repo/.github/workflows/release.yml@refs/tags/$MCP_PUBLISHER_VERSION" \
+            --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+      - run: ./mcp-publisher wait-for-npm --timeout 10m
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

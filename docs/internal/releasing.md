@@ -2,10 +2,10 @@
 
 ## Quick path
 
-1. Merge or push changes to `main` with [Conventional Commits](https://www.conventionalcommits.org).
+1. Open a PR and squash merge it into `main` once CI passes. Its title becomes the commit, so write it as a [Conventional Commit](https://www.conventionalcommits.org).
 2. The **Release** workflow opens or updates a PR named `chore(main): release X.Y.Z`.
 3. Review its changelog and version, then merge it.
-4. The workflow creates the `vX.Y.Z` tag and the GitHub release, and publishes to npm.
+4. The workflow creates the `vX.Y.Z` tag and the GitHub release, publishes to npm, and updates the [MCP Registry](../ia/0006-mcp-registry.md) entry.
 
 Do not edit versions, create tags or run `npm publish` by hand.
 
@@ -40,6 +40,7 @@ To choose a version yourself, add `Release-As: 1.0.0` to the body of a commit.
 | No release PR appears | Check the GitHub setting above, and that there is a `fix:` or `feat:` commit since the last tag |
 | Publishing fails with an authentication error | Compare the npm trusted publisher with the table above |
 | The tag exists but npm does not have the version | Fix the cause and use **Re-run failed jobs** on that run |
+| npm has the version but the MCP Registry does not | Use **Re-run failed jobs**. It does not publish to npm again |
 | A bad version was published | Release a fix. npm does not allow reusing a version number |
 
 GitHub does not run CI on PRs opened by the workflow's own token. The publish job runs the type check, tests and build before publishing.
