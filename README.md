@@ -4,7 +4,7 @@
 
 **Consulta marcas en México desde tu asistente de IA: riesgo de conflicto, estatus, logotipos y expedientes.**
 
-[![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![Licencia: Apache 2.0 + Commons Clause](https://img.shields.io/badge/licencia-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-servidor-8b5cf6)
+[![npm](https://img.shields.io/npm/v/@berserkerlabshq/marcanet-mcp?logo=npm&color=cb3837)](https://www.npmjs.com/package/@berserkerlabshq/marcanet-mcp) [![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![Licencia: Apache 2.0 + Commons Clause](https://img.shields.io/badge/licencia-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-servidor-8b5cf6)
 
 **Español** · [English](README.en.md)
 
@@ -209,6 +209,8 @@ npm run smoke
 ```
 
 `npm test` funciona sin conexión. `npm run smoke` consulta al IMPI, así que úsalo con moderación. Se hacen como máximo tres solicitudes a la vez y las respuestas se guardan en caché cinco minutos.
+
+Consulta también el [historial de cambios](CHANGELOG.md) y la [documentación interna](docs/README.md) (en inglés).
 
 ## 📄 Licencia
 

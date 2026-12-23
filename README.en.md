@@ -4,7 +4,7 @@
 
 **Check Mexican trademarks from your AI assistant: conflict risk, status, logos and case files.**
 
-[![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![License: Apache 2.0 + Commons Clause](https://img.shields.io/badge/license-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-server-8b5cf6)
+[![npm](https://img.shields.io/npm/v/@berserkerlabshq/marcanet-mcp?logo=npm&color=cb3837)](https://www.npmjs.com/package/@berserkerlabshq/marcanet-mcp) [![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![License: Apache 2.0 + Commons Clause](https://img.shields.io/badge/license-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-server-8b5cf6)
 
 [Español](README.md) · **English**
 
@@ -209,6 +209,8 @@ npm run smoke
 ```
 
 `npm test` works offline. `npm run smoke` queries IMPI, so run it sparingly. At most three requests run at once, and answers are cached for five minutes.
+
+See also the [changelog](CHANGELOG.md) and the [internal documentation](docs/README.md).
 
 ## 📄 License
 
