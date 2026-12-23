@@ -41,5 +41,6 @@ Before finishing a change, run the first three. Run `smoke` after touching `src/
 - Code, comments, tool texts and commits are in English. `README.md` is in Spanish and `README.en.md` in English: update both together.
 - Write the failing test first for bug fixes and new rules.
 - Use Conventional Commits, without AI attribution. They decide the next version and the changelog.
+- Never push to `main`. Open a PR and squash merge it once CI passes. The PR title becomes the commit on `main`, so write it as a Conventional Commit.
 - Do not edit version numbers, tags or released changelog entries by hand ([releasing](docs/internal/releasing.md)).
 - Record a product or architecture decision as a new file in `docs/ia/`, from its [template](docs/ia/README.md#template).

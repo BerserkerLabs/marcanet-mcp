@@ -9,4 +9,17 @@ it('keeps every copy of the version in sync', () => {
   expect(VERSION).toBe(version);
   expect(json('../package-lock.json').version).toBe(version);
   expect(json('../.release-please-manifest.json')['.']).toBe(version);
+
+  const server = json('../server.json');
+  expect(server.version).toBe(version);
+  expect(server.packages.map((entry: { version: string }) => entry.version)).toEqual([version]);
+});
+
+// The MCP Registry only accepts the server if the npm package declares the same name.
+it('identifies the npm package in the MCP Registry entry', () => {
+  const pkg = json('../package.json');
+  const server = json('../server.json');
+  expect(server.name).toBe(pkg.mcpName);
+  expect(server.packages[0].identifier).toBe(pkg.name);
+  expect(server.description.length).toBeLessThanOrEqual(100);
 });

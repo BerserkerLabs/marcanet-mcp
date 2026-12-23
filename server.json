@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.BerserkerLabs/marcanet-mcp",
+  "title": "Marcanet MCP",
+  "description": "Unofficial MCP for IMPI Marcanet 2.0: check Mexican trademark conflict risk, status and classes",
+  "repository": {
+    "url": "https://github.com/BerserkerLabs/marcanet-mcp",
+    "source": "github",
+    "id": "1508515218"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@berserkerlabshq/marcanet-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
