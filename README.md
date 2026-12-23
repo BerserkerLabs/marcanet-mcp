@@ -2,26 +2,26 @@
 
 <img src="assets/banner.svg" alt="marcanet-mcp" width="100%">
 
-**Check Mexican trademarks from your AI assistant: conflict risk, status, logos and case files.**
+**Consulta marcas en México desde tu asistente de IA: riesgo de conflicto, estatus, logotipos y expedientes.**
 
-[![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![License: Apache 2.0 + Commons Clause](https://img.shields.io/badge/license-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-server-8b5cf6)
+[![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![Licencia: Apache 2.0 + Commons Clause](https://img.shields.io/badge/licencia-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-servidor-8b5cf6)
 
-**English** · [Español](README.es.md)
+**Español** · [English](README.en.md)
 
-[Install](#-install) · [Usage](#-usage) · [Tools](#-tools) · [Results](#-reading-the-results) · [Limits](#-limits)
+[Instalación](#-instalación) · [Uso](#-uso) · [Herramientas](#-herramientas) · [Resultados](#-cómo-leer-los-resultados) · [Límites](#-límites)
 
 </div>
 
 ---
 
-An [MCP](https://modelcontextprotocol.io) server for [Marcanet 2.0](https://marcanet2.impi.gob.mx), the public trademark search of IMPI, Mexico's industrial property office. Ask in plain language; the assistant picks the classes, searches and explains the conflicts.
+Servidor [MCP](https://modelcontextprotocol.io) para [Marcanet 2.0](https://marcanet2.impi.gob.mx), el buscador público de marcas del Instituto Mexicano de la Propiedad Industrial (IMPI). Pregunta con tus palabras; el asistente elige las clases, busca y te explica los conflictos.
 
 > [!IMPORTANT]
-> Independent project, not affiliated with IMPI. Results are not legal advice, and the website's terms limit its materials to personal, non-commercial use. Read the [disclaimer](DISCLAIMER.md).
+> Proyecto independiente, sin afiliación con el IMPI. Los resultados no son asesoría legal, y los términos del sitio limitan sus materiales al uso personal y no comercial. Lee el [aviso legal](DISCLAIMER.md#español).
 
-## 🚀 Install
+## 🚀 Instalación
 
-You need [Node.js 20+](https://nodejs.org) and Git.
+Necesitas [Node.js 20 o posterior](https://nodejs.org) y Git.
 
 ```bash
 git clone https://github.com/BerserkerLabs/marcanet-mcp.git
@@ -30,7 +30,7 @@ npm install
 npm run build
 ```
 
-Then connect your client **from that same folder**:
+Después conecta tu cliente **desde esa misma carpeta**:
 
 **Claude Code**
 
@@ -51,152 +51,152 @@ gemini mcp add --scope user marcanet node "$(pwd)/dist/index.js"
 ```
 
 <details>
-<summary><b>Other clients</b> (JSON configuration)</summary>
+<summary><b>Otros clientes</b> (configuración JSON)</summary>
 
 <br>
 
-Many clients that run local (stdio) MCP servers accept this format. Use the absolute path of your copy:
+Muchos clientes que ejecutan servidores MCP locales (stdio) aceptan este formato. Usa la ruta absoluta de tu copia:
 
 ```json
 {
   "mcpServers": {
     "marcanet": {
       "command": "node",
-      "args": ["/absolute/path/to/marcanet-mcp/dist/index.js"]
+      "args": ["/ruta/absoluta/a/marcanet-mcp/dist/index.js"]
     }
   }
 }
 ```
 
-Clients that only accept remote servers cannot use it, because it runs on your computer.
+Los clientes que solo aceptan servidores remotos no pueden usarlo, porque se ejecuta en tu computadora.
 
 </details>
 
-Open a new session and try the first question below.
+Abre una sesión nueva y prueba la primera pregunta de abajo.
 
-## 💬 Usage
+## 💬 Uso
 
-| Ask | What you get |
+| Pregunta | Qué obtienes |
 | --- | --- |
-| "What is the risk of registering *Luna Azul* for my restaurant?" | Classes, risk and conflicts |
-| "Can I register the name of this project?" | The same, with classes taken from your project |
-| "What is the status of registro 46460?" | Derived status, case file and document link |
-| "Compare these two marks" | Side by side, with logos |
-| "Find logos similar to `~/logo.png`" | Similar logos (**uploads the image to IMPI**) |
-| "Export those results to Excel" | A file on your computer |
+| "¿Qué riesgo tiene registrar *Luna Azul* para mi restaurante?" | Clases, riesgo y conflictos |
+| "¿Puedo registrar el nombre de este proyecto?" | Lo mismo, con las clases deducidas de tu proyecto |
+| "¿Cuál es el estatus del registro 46460?" | Estatus calculado, expediente y enlace a los documentos |
+| "Compara estas dos marcas" | Comparación lado a lado, con logotipos |
+| "Busca logotipos parecidos a `~/logo.png`" | Logotipos similares (**sube la imagen al IMPI**) |
+| "Exporta esos resultados a Excel" | Un archivo en tu computadora |
 
-You do not need to know the Nice class:
+No necesitas saber la clase de Niza:
 
 ```mermaid
 flowchart LR
-    A["Your question<br/>and project"] --> B["The assistant works out<br/>what you sell"]
+    A["Tu pregunta<br/>y tu proyecto"] --> B["El asistente deduce<br/>qué vendes"]
     B --> C["suggest_nice_classes"]
     C --> D["check_trademark_<br/>availability"]
-    D --> E["Risk, conflicts,<br/>documents, next steps"]
+    D --> E["Riesgo, conflictos,<br/>documentos, próximos pasos"]
 ```
 
-The server cannot see your project; the assistant can. It should tell you which classes it assumed.
+El servidor no puede ver tu proyecto; el asistente sí. Debe decirte qué clases asumió.
 
-## 🧰 Tools
+## 🧰 Herramientas
 
-| Check | |
+| Revisar | |
 | --- | --- |
-| `check_trademark_availability` | Conflict risk for a name, per Nice class |
-| `get_trademark_status` | Status and case file by `expediente` or `registro` |
-| `compare_trademarks` | Two to five records side by side, with logos |
+| `check_trademark_availability` | Riesgo de conflicto de un nombre, por clase de Niza |
+| `get_trademark_status` | Estatus y expediente, por número de expediente o de registro |
+| `compare_trademarks` | De dos a cinco marcas lado a lado, con logotipos |
 
 <details>
-<summary><b>Search</b>: simple, phonetic, figurative and specialized</summary>
+<summary><b>Búsquedas</b>: simple, fonética, figurativa y especializada</summary>
 
 <br>
 
-| Tool | Purpose |
+| Herramienta | Para qué sirve |
 | --- | --- |
-| `search_simple` | Text in chosen fields (name, owner, goods...), with synonyms and similar person names |
-| `search_phonetic` | Names that sound similar |
-| `search_figurative` | Logos similar to a local image. **Uploads the image to IMPI** |
-| `search_specialized` | Nested AND/OR conditions, optionally with one phonetic and one image condition |
-| `list_search_fields` | Fields, comparisons and dropdown values |
+| `search_simple` | Texto en los campos que elijas (nombre, titular, productos...), con sinónimos y nombres de personas similares |
+| `search_phonetic` | Nombres que suenan parecido |
+| `search_figurative` | Logotipos parecidos a una imagen local. **Sube la imagen al IMPI** |
+| `search_specialized` | Condiciones Y/O anidadas, con una condición fonética y una de imagen opcionales |
+| `list_search_fields` | Campos, comparaciones y valores de las listas |
 
 </details>
 
 <details>
-<summary><b>Nice classes</b>: suggestions, descriptions and related classes</summary>
+<summary><b>Clases de Niza</b>: sugerencias, descripciones y clases relacionadas</summary>
 
 <br>
 
-| Tool | Purpose |
+| Herramienta | Para qué sirve |
 | --- | --- |
-| `suggest_nice_classes` | Rank classes for a product from short Spanish terms |
-| `search_nice_indications` | Page through the goods and services IMPI accepts |
-| `get_nice_class`, `get_related_classes` | Class description and related classes |
-| `get_nice_modifications` | Changes between yearly Nice versions |
+| `suggest_nice_classes` | Ordena las clases para un producto a partir de términos cortos en español |
+| `search_nice_indications` | Recorre los productos y servicios que acepta el IMPI |
+| `get_nice_class`, `get_related_classes` | Descripción de una clase y clases relacionadas |
+| `get_nice_modifications` | Cambios entre las versiones anuales de Niza |
 
 </details>
 
 <details>
-<summary><b>Files and other data</b>: Excel, PDF, logos, sounds and statistics</summary>
+<summary><b>Archivos y otros datos</b>: Excel, PDF, logotipos, sonidos y estadísticas</summary>
 
 <br>
 
-| Tool | Purpose |
+| Herramienta | Para qué sirve |
 | --- | --- |
-| `export_search_results` | Excel or PDF of any search, up to 1000 results |
-| `export_trademark_file` | PDF summary of one case file |
-| `get_trademark_logo` | Logo as an image |
-| `download_mark_file` | Sound or other file attached to a mark |
-| `get_statistics` | Totals, years, filing channels, states and countries |
-| `search_geographical_indications` | Appellations of origin and geographical indications |
-| `get_usage_guide` | Explains the server to the assistant |
+| `export_search_results` | Excel o PDF de cualquier búsqueda, hasta 1000 resultados |
+| `export_trademark_file` | PDF con el resumen de un expediente |
+| `get_trademark_logo` | Logotipo como imagen |
+| `download_mark_file` | Sonido u otro archivo adjunto a una marca |
+| `get_statistics` | Totales, años, medios de presentación, estados y países |
+| `search_geographical_indications` | Denominaciones de origen e indicaciones geográficas |
+| `get_usage_guide` | Le explica el servidor al asistente |
 
-Files go to the `outputDir` argument, else `MARCANET_DOWNLOAD_DIR`, else `~/Downloads/marcanet`. Existing files are never overwritten.
+Los archivos se guardan en el argumento `outputDir`; si no, en `MARCANET_DOWNLOAD_DIR`; si no, en `~/Downloads/marcanet`. Nunca se sobrescribe un archivo existente.
 
 </details>
 
-The prompt `full_trademark_check` (name, optional product) runs a complete check.
+El prompt `full_trademark_check` (nombre y, si quieres, producto) hace una revisión completa.
 
-## 📊 Reading the results
+## 📊 Cómo leer los resultados
 
-| Risk | Meaning |
+| Riesgo | Significado |
 | --- | --- |
-| 🔴 `HIGH` | A live mark in the requested classes is identical or very similar |
-| 🟡 `MEDIUM` | Weaker matches, matches only in related classes, or an incomplete search |
-| 🟢 `LOW` | No obvious obstacle was found. **It does not mean the name is available** |
+| 🔴 `HIGH` (alto) | Hay una marca idéntica o muy parecida, vigente o en trámite, en las clases consultadas |
+| 🟡 `MEDIUM` (medio) | Coincidencias más débiles, solo en clases relacionadas, o búsqueda incompleta |
+| 🟢 `LOW` (bajo) | No apareció un obstáculo evidente. **No significa que el nombre esté disponible** |
 
-A mark whose status could not be checked counts as live. Without classes, all 45 are searched and you get the risk per class, with no overall verdict.
+Si no se pudo verificar el estatus de una marca, cuenta como vigente. Sin clases, se buscan las 45 y obtienes el riesgo por clase, sin veredicto global.
 
 <details>
-<summary><b>Status values</b>, and why they differ from IMPI's label</summary>
+<summary><b>Valores de estatus</b>, y por qué difieren de la etiqueta del IMPI</summary>
 
 <br>
 
-IMPI's own label is misleading: many registered, unexpired marks appear as "En trámite", and many expired ones as "Concedido". The server derives the status from the registration number, expiry date and label.
+La etiqueta del IMPI puede confundir: muchas marcas registradas y vigentes aparecen "En trámite", y muchas vencidas como "Concedido". El servidor calcula el estatus con el número de registro, la fecha de vigencia y la etiqueta.
 
-| Status | Meaning |
+| Estatus | Significado |
 | --- | --- |
-| `REGISTERED_ACTIVE` | Registered and not expired |
-| `REGISTERED_GRACE_PERIOD` | Expired up to six months ago; can still be renewed (LFPPI art. 237) |
-| `EXPIRED` | Expired beyond the grace period |
-| `APPLICATION_PENDING` | Application without a registration yet |
-| `CLOSED_WITHOUT_REGISTRATION` | Application closed without registration |
-| `UNKNOWN` | Missing or contradictory data |
+| `REGISTERED_ACTIVE` | Registrada y sin vencer |
+| `REGISTERED_GRACE_PERIOD` | Venció hace seis meses o menos; todavía se puede renovar (LFPPI, art. 237) |
+| `EXPIRED` | Vencida, fuera del plazo de gracia |
+| `APPLICATION_PENDING` | Solicitud que todavía no tiene registro |
+| `CLOSED_WITHOUT_REGISTRATION` | Solicitud concluida sin registro |
+| `UNKNOWN` | Datos faltantes o contradictorios |
 
-`rawStatus` keeps IMPI's label, and `needsManualCheck` marks records to confirm in the documents.
+`rawStatus` conserva la etiqueta del IMPI, y `needsManualCheck` señala lo que conviene confirmar en los documentos.
 
 </details>
 
-**Case documents.** Marks come with a `documentViewerUrl` that opens IMPI's viewer, where you can download the application, official letters, title and declarations of use. The viewer is protected against automated access, so you open the link yourself.
+**Documentos del expediente.** Las marcas incluyen un `documentViewerUrl` que abre el visor del IMPI, donde puedes descargar la solicitud, los oficios, el título y las declaraciones de uso. El visor está protegido contra el acceso automatizado, por eso el enlace lo abres tú.
 
-## 🚧 Limits
+## 🚧 Límites
 
-- It cannot read declarations of use (LFPPI art. 233), cancellations or nullity proceedings. Look for them in the case documents.
-- The availability check compares names only: not logos, famous marks in other classes, or descriptiveness.
-- Common names have more candidates than it checks one by one. The report says how many were not checked.
-- Logo searches return weak matches; look at `figurativeScore`.
-- IMPI appears to cap phonetic searches at 1000 matches. Reports say when that limit was reached.
-- The API is unofficial and may change. A failure is reported as an error, never as "no results".
+- No puede leer declaraciones de uso (LFPPI, art. 233), cancelaciones ni nulidades. Búscalas en los documentos del expediente.
+- La revisión de disponibilidad solo compara nombres: no evalúa logotipos, marcas famosas en otras clases ni si el nombre es descriptivo.
+- Los nombres comunes tienen más candidatos de los que verifica uno por uno. El reporte indica cuántos quedaron sin verificar.
+- La búsqueda por logotipo devuelve coincidencias débiles; fíjate en `figurativeScore`.
+- El IMPI parece limitar la búsqueda fonética a 1000 coincidencias. El reporte avisa cuando se alcanza ese límite.
+- La API no es oficial y puede cambiar. Una falla se informa como error, nunca como "sin resultados".
 
-## 🛠 Development
+## 🛠 Desarrollo
 
 ```bash
 npm run typecheck
@@ -205,19 +205,19 @@ npm run build
 npm run smoke
 ```
 
-`npm test` works offline. `npm run smoke` queries IMPI, so run it sparingly. At most three requests run at once, and answers are cached for five minutes.
+`npm test` funciona sin conexión. `npm run smoke` consulta al IMPI, así que úsalo con moderación. Se hacen como máximo tres solicitudes a la vez y las respuestas se guardan en caché cinco minutos.
 
-## 📄 License
+## 📄 Licencia
 
-The code is source-available under [Apache 2.0 with the Commons Clause](LICENSE).
+El código está disponible bajo [Apache 2.0 con la Commons Clause](LICENSE).
 
-| You can | You cannot |
+| Puedes | No puedes |
 | --- | --- |
-| Use it for free, also inside a company | Sell it as is or with minor changes |
-| Modify it and share it for free, keeping the credits and [NOTICE](NOTICE) | Charge for hosting it or for support related to it |
-| Build and sell products that add substantial value of their own | Assume this license covers IMPI's data |
+| Usarlo gratis, también dentro de una empresa | Venderlo tal cual o con cambios menores |
+| Modificarlo y compartirlo gratis, conservando los créditos y el archivo [NOTICE](NOTICE) | Cobrar por alojarlo o por dar soporte relacionado con él |
+| Crear y vender productos que aporten un valor propio sustancial | Asumir que esta licencia cubre los datos del IMPI |
 
-This is a summary; the [LICENSE](LICENSE) text prevails.
+Esto es un resumen; prevalece el texto de [LICENSE](LICENSE).
 
 > [!WARNING]
-> **IMPI's data is not covered.** The website's terms limit its materials to personal, non-commercial use. You must comply with IMPI's requirements and are solely responsible for any infringement. Read [NOTICE](NOTICE) and the [disclaimer](DISCLAIMER.md).
+> **Los datos del IMPI no están incluidos.** Los términos del sitio limitan sus materiales al uso personal y no comercial. Debes cumplir los requerimientos del IMPI y eres el único responsable de cualquier infracción. Lee [NOTICE](NOTICE) y el [aviso legal](DISCLAIMER.md#español).
