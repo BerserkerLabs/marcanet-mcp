@@ -16,6 +16,8 @@
 
 Servidor [MCP](https://modelcontextprotocol.io) para [Marcanet 2.0](https://marcanet2.impi.gob.mx), el buscador público de marcas del Instituto Mexicano de la Propiedad Industrial (IMPI). Pregunta con tus palabras; el asistente elige las clases, busca y te explica los conflictos.
 
+Creado por [Berserker Labs](https://berserkerlabs.dev), estudio de software a la medida en Guadalajara, México.
+
 > [!IMPORTANT]
 > Proyecto independiente, sin afiliación con el IMPI. Los resultados no son asesoría legal, y los términos del sitio limitan sus materiales al uso personal y no comercial. Lee el [aviso legal](DISCLAIMER.md#español).
 

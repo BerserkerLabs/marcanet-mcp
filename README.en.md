@@ -16,6 +16,8 @@
 
 An [MCP](https://modelcontextprotocol.io) server for [Marcanet 2.0](https://marcanet2.impi.gob.mx), the public trademark search of IMPI, Mexico's industrial property office. Ask in plain language; the assistant picks the classes, searches and explains the conflicts.
 
+Built by [Berserker Labs](https://berserkerlabs.dev/en/), a custom software studio in Guadalajara, Mexico.
+
 > [!IMPORTANT]
 > Independent project, not affiliated with IMPI. Results are not legal advice, and the website's terms limit its materials to personal, non-commercial use. Read the [disclaimer](DISCLAIMER.md).
 
