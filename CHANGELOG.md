@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0](https://github.com/BerserkerLabs/marcanet-mcp/compare/v0.2.0...v0.3.0) (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* rename the npm package to @berserkerlabs/marcanet-mcp ([#4](https://github.com/BerserkerLabs/marcanet-mcp/issues/4))
+
+### Features
+
+* rename the npm package to @berserkerlabs/marcanet-mcp ([#4](https://github.com/BerserkerLabs/marcanet-mcp/issues/4)) ([e26a9ea](https://github.com/BerserkerLabs/marcanet-mcp/commit/e26a9eac0ff9d2df990e309de12f955e0c40ff92))
+
 ## [0.2.0](https://github.com/BerserkerLabs/marcanet-mcp/compare/v0.1.0...v0.2.0) (2026-12-23)
 
 
