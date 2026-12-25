@@ -4,7 +4,7 @@
 
 **Consulta marcas en México desde tu asistente de IA: riesgo de conflicto, estatus, logotipos y expedientes.**
 
-[![npm](https://img.shields.io/npm/v/@berserkerlabshq/marcanet-mcp?logo=npm&color=cb3837)](https://www.npmjs.com/package/@berserkerlabshq/marcanet-mcp) [![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![Licencia: Apache 2.0 + Commons Clause](https://img.shields.io/badge/licencia-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-servidor-8b5cf6)
+[![npm](https://img.shields.io/npm/v/@berserkerlabs/marcanet-mcp?logo=npm&color=cb3837)](https://www.npmjs.com/package/@berserkerlabs/marcanet-mcp) [![CI](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/BerserkerLabs/marcanet-mcp/actions/workflows/ci.yml) [![Licencia: Apache 2.0 + Commons Clause](https://img.shields.io/badge/licencia-Apache_2.0_%2B_Commons_Clause-blue.svg)](LICENSE) ![Node.js 20+](https://img.shields.io/badge/node-20%2B-339933?logo=nodedotjs&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-servidor-8b5cf6)
 
 **Español** · [English](README.en.md)
 
@@ -28,19 +28,19 @@ Necesitas [Node.js 20 o posterior](https://nodejs.org). Ejecuta el comando de tu
 **Claude Code**
 
 ```bash
-claude mcp add --scope user marcanet -- npx -y @berserkerlabshq/marcanet-mcp
+claude mcp add --scope user marcanet -- npx -y @berserkerlabs/marcanet-mcp
 ```
 
 **Codex**
 
 ```bash
-codex mcp add marcanet -- npx -y @berserkerlabshq/marcanet-mcp
+codex mcp add marcanet -- npx -y @berserkerlabs/marcanet-mcp
 ```
 
 **Gemini CLI**
 
 ```bash
-gemini mcp add --scope user marcanet npx -- -y @berserkerlabshq/marcanet-mcp
+gemini mcp add --scope user marcanet npx -- -y @berserkerlabs/marcanet-mcp
 ```
 
 <details>
@@ -55,7 +55,7 @@ Muchos clientes que ejecutan servidores MCP locales (stdio) aceptan este formato
   "mcpServers": {
     "marcanet": {
       "command": "npx",
-      "args": ["-y", "@berserkerlabshq/marcanet-mcp"]
+      "args": ["-y", "@berserkerlabs/marcanet-mcp"]
     }
   }
 }
