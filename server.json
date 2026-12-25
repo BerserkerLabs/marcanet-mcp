@@ -12,7 +12,7 @@
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@berserkerlabshq/marcanet-mcp",
+      "identifier": "@berserkerlabs/marcanet-mcp",
       "version": "0.2.0",
       "transport": {
         "type": "stdio"

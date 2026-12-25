@@ -1,6 +1,6 @@
 # marcanet-mcp
 
-MCP server (TypeScript, ESM, stdio) for Marcanet 2.0, IMPI's public trademark search in Mexico. Published on npm as `@berserkerlabshq/marcanet-mcp`.
+MCP server (TypeScript, ESM, stdio) for Marcanet 2.0, IMPI's public trademark search in Mexico. Published on npm as `@berserkerlabs/marcanet-mcp`.
 
 ## Commands
 
