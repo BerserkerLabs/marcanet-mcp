@@ -65,6 +65,30 @@ Clients that only accept remote servers cannot use it, because it runs on your c
 
 </details>
 
+<details>
+<summary><b>With pnpm, Bun or Deno</b></summary>
+
+<br>
+
+In the Claude Code and Codex commands, replace `npx -y @berserkerlabs/marcanet-mcp` with the one for your tool:
+
+| Tool | Command | Needs Node.js? |
+| --- | --- | --- |
+| pnpm | `pnpm dlx @berserkerlabs/marcanet-mcp` | Yes |
+| Bun | `bunx @berserkerlabs/marcanet-mcp` | No |
+
+In Gemini CLI, the dashes go after the program: `gemini mcp add --scope user marcanet bunx -- @berserkerlabs/marcanet-mcp`.
+
+Deno 2 does not need Node.js either, but it asks for explicit permissions. For example, in Claude Code:
+
+```bash
+claude mcp add --scope user marcanet -- deno run --allow-net=marcanet2.impi.gob.mx --allow-env=HOME,MARCANET_DOWNLOAD_DIR --allow-sys=homedir --allow-read --allow-write npm:@berserkerlabs/marcanet-mcp
+```
+
+It only connects to the Marcanet website. It reads the images you want to search for and saves the files you download. Deno may take 24 hours to accept a newly published version.
+
+</details>
+
 Open a new session and try the first question below.
 
 ## 💬 Usage

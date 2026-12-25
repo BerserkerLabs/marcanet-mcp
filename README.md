@@ -65,6 +65,30 @@ Los clientes que solo aceptan servidores remotos no pueden usarlo, porque se eje
 
 </details>
 
+<details>
+<summary><b>Con pnpm, Bun o Deno</b></summary>
+
+<br>
+
+En los comandos de Claude Code y Codex, cambia `npx -y @berserkerlabs/marcanet-mcp` por el de tu herramienta:
+
+| Herramienta | Comando | ¿Necesita Node.js? |
+| --- | --- | --- |
+| pnpm | `pnpm dlx @berserkerlabs/marcanet-mcp` | Sí |
+| Bun | `bunx @berserkerlabs/marcanet-mcp` | No |
+
+En Gemini CLI, los guiones van después del programa: `gemini mcp add --scope user marcanet bunx -- @berserkerlabs/marcanet-mcp`.
+
+Deno 2 tampoco necesita Node.js, pero pide permisos explícitos. Por ejemplo, en Claude Code:
+
+```bash
+claude mcp add --scope user marcanet -- deno run --allow-net=marcanet2.impi.gob.mx --allow-env=HOME,MARCANET_DOWNLOAD_DIR --allow-sys=homedir --allow-read --allow-write npm:@berserkerlabs/marcanet-mcp
+```
+
+Solo se conecta al sitio de Marcanet. Lee las imágenes que quieras buscar y guarda los archivos que descargues. Deno puede tardar 24 horas en aceptar una versión recién publicada.
+
+</details>
+
 Abre una sesión nueva y prueba la primera pregunta de abajo.
 
 ## 💬 Uso
